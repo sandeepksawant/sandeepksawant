@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Sandeep Sawant 👋
 
-<!--
-**sandeepksawant/sandeepksawant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+🎓 MCA Student | BCA Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Full-Stack Web Development
+
+🌱 Learning JavaScript, React.js, Node.js and SQL
+
+🛠️ Knowledge of C++ and Data Structures
+
+🚀 Building projects and improving my development skills.
+
+Technologies & Skills
+
+- JavaScript
+- React.js
+- HTML & CSS
+- Node.js
+- MySQL
+- PostgreSQL
+- C++
+
+Featured Project
+
+- PDFora – Online PDF Tools
+
+🔗 https://pdfora-tools.vercel.app/
